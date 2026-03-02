@@ -1,0 +1,6 @@
+.DS_Store
+lex.yy.c
+*.o
+exercise1/ex1
+exercise2/concord
+exercise3/concord_chain
